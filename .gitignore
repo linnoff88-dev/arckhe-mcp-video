@@ -27,7 +27,7 @@ venv/
 *.aac
 *.jpg
 *.jpeg
-*.png
+# *.png
 !index.html
 .DS_Store
 node_modules/
@@ -53,7 +53,7 @@ IMPROVEMENTS_SUMMARY.md
 MCP-VIDEO-FEEDBACK.md
 RELEASE_NOTES_v*.md
 CLAUDE.md
-glama-score*.png
+glama-score# *.png
 
 # Coverage data
 .coverage
