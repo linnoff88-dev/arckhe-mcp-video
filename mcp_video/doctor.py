@@ -276,7 +276,7 @@ def _check_crush() -> dict[str, Any]:
         "path": None,
         "version": None,
         "install_hint": (
-            "CRUSH shaders not found. Set MCP_VIDEO_CRUSH_PATH env var or install to ~/.mcp-video/crush-js/src. "
+            "CRUSH shaders not found. Set MCP_VIDEO_CRUSH_PATH env var or install to ~/.arckhe-mcp-video/crush-js/src. "
             "See https://github.com/pushingsquares/crush for installation."
         ),
     }

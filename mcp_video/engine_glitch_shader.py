@@ -38,7 +38,7 @@ def _resolve_crush_path() -> str:
 
     Resolution order:
     1. MCP_VIDEO_CRUSH_PATH environment variable
-    2. ~/.mcp-video/crush-js/src
+    2. ~/.arckhe-mcp-video/crush-js/src
     3. Bundled relative path (../../../../CRUSH_SHADERS/crush-js/src from render script)
     """
     env_path = os.environ.get("MCP_VIDEO_CRUSH_PATH")

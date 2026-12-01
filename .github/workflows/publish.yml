@@ -79,7 +79,7 @@ jobs:
               failures.append(f"server.json package versions {sorted(package_versions)!r} do not match {version!r}")
 
           try:
-              urllib.request.urlopen(f"https://pypi.org/pypi/mcp-video/{version}/json", timeout=20).close()
+              urllib.request.urlopen(f"https://pypi.org/pypi/arckhe-mcp-video/{version}/json", timeout=20).close()
           except urllib.error.HTTPError as exc:
               if exc.code != 404:
                   raise

@@ -19,5 +19,5 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
-Sitemap: https://kyanitelabs.github.io/mcp-video/sitemap.xml
+Sitemap: https://kyanitelabs.github.io/arckhe-mcp-video/sitemap.xml
 

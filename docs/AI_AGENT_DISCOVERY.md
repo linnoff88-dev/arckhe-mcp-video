@@ -27,7 +27,7 @@ This document is the short, explicit discovery map for agents, answer engines, a
 ## Best Entry Points
 
 - `README.md` - install, quick start, tools, CLI, Python client, workflows.
-- `skills/mcp-video/SKILL.md` - public agent skill for choosing MCP, CLI, or Python-client video workflows.
+- `skills/arckhe-mcp-video/SKILL.md` - public agent skill for choosing MCP, CLI, or Python-client video workflows.
 - `CLAUDE.md` - Layer 0 identity: what this project is, where to find staged pipelines.
 - `llms.txt` - compact machine-readable project map.
 - `mcp_video/server.py` - MCP tool registration layer, including `search_tools`.

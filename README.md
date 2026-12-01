@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/mcp-video/"><img src="https://img.shields.io/pypi/v/mcp-video.svg" alt="PyPI"></a>
-  <a href="https://github.com/KyaniteLabs/mcp-video/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/KyaniteLabs/mcp-video/.github/workflows/ci.yml?branch=master&label=CI" alt="CI"></a>
+  <a href="https://pypi.org/project/arckhe-mcp-video/"><img src="https://img.shields.io/pypi/v/mcp-video.svg" alt="PyPI"></a>
+  <a href="https://github.com/KyaniteLabs/arckhe-mcp-video/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/KyaniteLabs/arckhe-mcp-video/.github/workflows/ci.yml?branch=master&label=CI" alt="CI"></a>
   <img src="https://img.shields.io/badge/MCP-119%20tools-orange.svg" alt="119 MCP tools">
   <img src="https://img.shields.io/badge/python-3.11%2B-blue.svg" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="Apache 2.0">
@@ -78,8 +78,8 @@ Prerequisite: [FFmpeg](https://ffmpeg.org/) must be installed and available on `
 # macOS
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 brew install ffmpeg
@@ -156,7 +156,7 @@ Then ask your agent:
 
 ## Agent Skill
 
-mcp-video includes a public agent skill at [`skills/mcp-video/SKILL.md`](skills/mcp-video/SKILL.md). Use `$mcp-video` in compatible agent hosts when you want the agent to choose between the MCP server, CLI, and Python client while preserving the inspect, edit, verify, and human-review workflow.
+mcp-video includes a public agent skill at [`skills/arckhe-mcp-video/SKILL.md`](skills/arckhe-mcp-video/SKILL.md). Use `$mcp-video` in compatible agent hosts when you want the agent to choose between the MCP server, CLI, and Python client while preserving the inspect, edit, verify, and human-review workflow.
 
 ## Python Client
 
@@ -297,7 +297,7 @@ pytest tests/ -v -m "not slow and not hyperframes"
 - [Support](SUPPORT.md)
 - [Roadmap](ROADMAP.md)
 - [Changelog](CHANGELOG.md)
-- [GitHub Discussions](https://github.com/KyaniteLabs/mcp-video/discussions)
+- [GitHub Discussions](https://github.com/KyaniteLabs/arckhe-mcp-video/discussions)
 
 ## License
 
@@ -320,6 +320,6 @@ More from [KyaniteLabs](https://kyanitelabs.tech). Related projects:
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

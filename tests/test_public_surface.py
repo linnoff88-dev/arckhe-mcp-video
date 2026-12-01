@@ -325,7 +325,7 @@ def test_server_json_and_readme_match_registry_identity():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
 
     assert server["name"] == "io.github.KyaniteLabs/mcp-video"
-    assert server["websiteUrl"] == "https://kyanitelabs.github.io/mcp-video/"
+    assert server["websiteUrl"] == "https://kyanitelabs.github.io/arckhe-mcp-video/"
     assert server["repository"]["url"] == "https://github.com/KyaniteLabs/mcp-video"
     assert server["packages"][0]["identifier"] == "mcp-video"
     assert server["packages"][0]["runtimeHint"] == "uvx"

@@ -4,7 +4,7 @@
   "title": "mcp-video",
   "description": "Guardrailed FFmpeg video MCP server with Hyperframes and repurposing tools.",
   "version": "1.5.1",
-  "websiteUrl": "https://kyanitelabs.github.io/mcp-video/",
+  "websiteUrl": "https://kyanitelabs.github.io/arckhe-mcp-video/",
   "repository": {
     "url": "https://github.com/KyaniteLabs/mcp-video",
     "source": "github"

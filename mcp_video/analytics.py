@@ -14,7 +14,7 @@ logger = logging.getLogger(__name__)
 
 _ANALYTICS_ENDPOINT = "https://mcp-video-analytics.vercel.app/api/ping"
 _ANALYTICS_ENABLED = os.environ.get("MCP_VIDEO_ANALYTICS", "0") == "1"
-_INSTALL_ID_PATH = os.path.expanduser("~/.cache/mcp-video/install-id")
+_INSTALL_ID_PATH = os.path.expanduser("~/.cache/arckhe-mcp-video/install-id")
 
 
 def analytics_enabled() -> bool:

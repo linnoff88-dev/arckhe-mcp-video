@@ -22,7 +22,7 @@ mcp-video gives AI agents 119 structured tools for FFmpeg-based video editing, P
 - `README.md`: public overview and install guide
 - `docs/TOOLS.md`: MCP tool reference
 - `docs/AI_AGENT_DISCOVERY.md`: agent discovery guidance
-- `skills/mcp-video/SKILL.md`: public agent skill for guarded video workflows
+- `skills/arckhe-mcp-video/SKILL.md`: public agent skill for guarded video workflows
 - `mcp_video/creation_engine.py`: cARCKHÉtic project, style-pack, storyboard, and shot-prompt helpers
 - `mcp_video/engine_repurpose.py`: local platform package planning and rendering
 - `examples/`: usage examples

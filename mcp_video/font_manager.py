@@ -8,7 +8,7 @@ import urllib.error
 
 from .errors import MCPVideoError
 
-_FONT_CACHE_DIR = os.path.expanduser("~/.cache/mcp-video/fonts")
+_FONT_CACHE_DIR = os.path.expanduser("~/.cache/arckhe-mcp-video/fonts")
 
 # Map of common Google Fonts names to their direct TTF URLs
 _GOOGLE_FONT_URLS: dict[str, str] = {
