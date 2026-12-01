@@ -1,5 +1,3 @@
-**Idiomas:** [Português](README.pt.md)
-
 [![arckhe-mcp-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mcp-video/)
 
 <p align="center">
