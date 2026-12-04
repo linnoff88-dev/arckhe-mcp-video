@@ -6,7 +6,7 @@ This is a practical project-specific licensing summary for `mcp-video`.
 
 ## Project license
 
-The `mcp-video` Python package is released under **Apache 2.0**. See [LICENSE](LICENSE).
+The `mcp-video` Python package is released under **Apache 2.0**. See [https://linnoff88-dev.github.io/arckhe-mcp-video/](https://linnoff88-dev.github.io/arckhe-mcp-video/).
 
 ## Important dependency and tooling caveats
 
