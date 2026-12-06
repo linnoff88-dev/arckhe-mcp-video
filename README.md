@@ -152,7 +152,7 @@ Then ask your agent:
 
 ## Agent Skill
 
-mcp-video includes a public agent skill at [`https://linnoff88-dev.github.io/arckhe-mcp-video/`](https://linnoff88-dev.github.io/arckhe-mcp-video/). Use `$mcp-video` in compatible agent hosts when you want the agent to choose between the MCP server, CLI, and Python client while preserving the inspect, edit, verify, and human-review workflow.
+mcp-video includes a public agent skill at [`https://linnoff88-dev.github.io/arckhe-mcp-video/](https://linnoff88-dev.github.io/arckhe-mcp-video/). Use `$mcp-video` in compatible agent hosts when you want the agent to choose between the MCP server, CLI, and Python client while preserving the inspect, edit, verify, and human-review workflow.
 
 ## Python Client
 
